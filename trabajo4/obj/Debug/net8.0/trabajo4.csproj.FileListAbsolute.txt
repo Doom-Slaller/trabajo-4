@@ -1,0 +1,14 @@
+C:\dev\C - sharp\trabajo4\trabajo4\bin\Debug\net8.0\trabajo4.exe
+C:\dev\C - sharp\trabajo4\trabajo4\bin\Debug\net8.0\trabajo4.deps.json
+C:\dev\C - sharp\trabajo4\trabajo4\bin\Debug\net8.0\trabajo4.runtimeconfig.json
+C:\dev\C - sharp\trabajo4\trabajo4\bin\Debug\net8.0\trabajo4.dll
+C:\dev\C - sharp\trabajo4\trabajo4\bin\Debug\net8.0\trabajo4.pdb
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.AssemblyInfoInputs.cache
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.AssemblyInfo.cs
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.csproj.CoreCompileInputs.cache
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.dll
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\refint\trabajo4.dll
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.pdb
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\trabajo4.genruntimeconfig.cache
+C:\dev\C - sharp\trabajo4\trabajo4\obj\Debug\net8.0\ref\trabajo4.dll
